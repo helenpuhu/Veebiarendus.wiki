@@ -3,6 +3,9 @@ Sait asub: http://ingesboutique.eu/ingesboutique/
 
 **Saidil on HTTPS ja kasutakse muid turvalisuse norme (nt admin kataloogile on ligipääs keelatud).**
 
+Taotlesin Zone kaudu domeenile SSL sertifikaadi
+![](http://i.imgur.com/YJdWWwN.png)
+
 **Saidil on näidissisu piisavas mahus, et paistab korralik leht ja ei ole liigseid komponente, mida ei kasutata.**
 
 **Saidil saab lisada kommentaare postitustele või e-poe puhul toodetele, soovitavalt DISQUS.**
