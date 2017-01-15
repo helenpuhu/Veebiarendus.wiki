@@ -8,6 +8,8 @@ Taotlesin Zone kaudu domeenile SSL sertifikaadi
 
 **Saidil on näidissisu piisavas mahus, et paistab korralik leht ja ei ole liigseid komponente, mida ei kasutata.**
 
+Tingimus on täidetud
+
 **Saidil saab lisada kommentaare postitustele või e-poe puhul toodetele, soovitavalt DISQUS.**
 
 ![](http://i.imgur.com/PEAurx6.png)
