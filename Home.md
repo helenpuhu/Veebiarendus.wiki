@@ -14,7 +14,11 @@
 
 **Saidil on galerii (töötab ka mobiilsel seadmel näpu pühkimisega), e-poe puhul toote juures tootepiltidele sama nõue.**
 
-**Saidil on erilahendusena korralikud Not Found 404 ja Site Down 500 lehed (mõtteid). Leht on tavaliselt maas siis kui arendaja midagi uuendab või parandab. **
+![](http://i.imgur.com/4SemdMn.png)
+
+**Saidil on erilahendusena korralikud Not Found 404 ja Site Down 500 lehed (mõtteid). Leht on tavaliselt maas siis kui arendaja midagi uuendab või parandab.**
+
+![](http://i.imgur.com/cjBCHae.png)
 
 **Saidil on töötav otsing (nt Google Custom Search).**
 
@@ -22,7 +26,11 @@
 
 **Saidil on saidikaart XML kujul (ingl sitemap).**
 
+![](http://i.imgur.com/7s6Y0Tp.png)
+
 **Saidil on kasutusel kohanduvad pildid (kes julgeb siis Art Directioniga).**
+Pildid on nii mobiilis kui desktopis normaalse ilusa suurusega (pildil mobiilivaade)
+![](http://i.imgur.com/nPZ4kyg.png)
 
 **Saidi kujundus töötab hästi mobiilsel seadmel.**
 
