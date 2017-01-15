@@ -28,7 +28,12 @@
 
 **Saidil on töötav otsing (nt Google Custom Search).**
 
+![](http://i.imgur.com/bDtY8O5.png)
+![](http://i.imgur.com/ExpVXQT.png)
+
 **Saidil on töötav RSS viide.**
+
+Asub lehel: feed://ingesboutique.eu/ingesboutique/feed/
 
 **Saidil on saidikaart XML kujul (ingl sitemap).**
 
