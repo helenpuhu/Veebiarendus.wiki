@@ -1,3 +1,6 @@
+Sait asub: http://ingesboutique.eu/ingesboutique/
+
+
 **Saidil on HTTPS ja kasutakse muid turvalisuse norme (nt admin kataloogile on ligipääs keelatud).**
 
 **Saidil on näidissisu piisavas mahus, et paistab korralik leht ja ei ole liigseid komponente, mida ei kasutata.**
