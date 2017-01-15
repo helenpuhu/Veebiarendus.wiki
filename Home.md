@@ -8,7 +8,9 @@
 
 **Saidil on kontaktivorm, soovitatavalt reCAPTCHA‘ga.**
 
-**Saidile on lisatud Google Analytics.**
+**Saidile on lisatud Google Analytics, Saidil on üles seatud A-B testimine (nt Google Analytcs’i kaudu).**
+
+![](http://i.imgur.com/P8j5NgN.png)
 
 **Saidil on üks leht küljemenüüga alamlehtedest ja nendele saab ligi.**
 
@@ -34,12 +36,14 @@ Pildid on nii mobiilis kui desktopis normaalse ilusa suurusega (pildil mobiiliva
 
 **Saidi kujundus töötab hästi mobiilsel seadmel.**
 
+![](https://scontent-arn2-1.xx.fbcdn.net/v/l/t34.0-12/16111492_10154979172903566_1716748059_n.jpg?oh=ed8e2007e814b6bb6568a4cc4f524515&oe=587E6C45)
+
 **Saidil on varundamine väljaspool serverit (andmebaas ja failid).**
+
+Sait on varundatud Zone'is, kasutan Zone+ paketti, backupe saab teha tagasiulatuvalt kaks nädalat.
+
+![](http://i.imgur.com/QRRwzoE.png)
 
 **Saidil on genereeritud sobivad favicon’id.**
 
 ![](http://i.imgur.com/VV7wgee.png)
-
-**Saidil on üles seatud A-B testimine (nt Google Analytcs’i kaudu).**
-
-**Installeerimise juhis ja tõendus kogu eelpool loetletud funktsionaalsuste kohta GitHub’i Wik‘i keskkonnas.**
