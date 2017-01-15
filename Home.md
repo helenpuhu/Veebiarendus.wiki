@@ -29,7 +29,7 @@
 **Saidil on varundamine väljaspool serverit (andmebaas ja failid).**
 
 **Saidil on genereeritud sobivad favicon’id.**
-![](http://imgur.com/VV7wgee)
+![](http://i.imgur.com/VV7wgee.png)
 **Saidil on üles seatud A-B testimine (nt Google Analytcs’i kaudu).**
 
 **Installeerimise juhis ja tõendus kogu eelpool loetletud funktsionaalsuste kohta GitHub’i Wik‘i keskkonnas.**
